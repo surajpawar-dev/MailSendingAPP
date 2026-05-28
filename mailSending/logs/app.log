@@ -1,0 +1,107 @@
+2025-04-11T03:30:11.711+05:30  INFO 5520 --- [mailSending] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-04-11T03:30:11.750+05:30  INFO 5520 --- [mailSending] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-04-11T03:30:11.803+05:30  INFO 5520 --- [mailSending] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-04-11T03:30:11.851+05:30  INFO 5520 --- [mailSending] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-04-11T03:30:11.870+05:30  INFO 5520 --- [mailSending] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-04-11T03:30:16.972+05:30  INFO 17616 --- [mailSending] [main] c.s.mailSending.MailSendingApplication   : Starting MailSendingApplication using Java 22.0.2 with PID 17616 (E:\SpringBoot\MailSendingApp\mailSending\target\classes started by ASUS in E:\SpringBoot\MailSendingApp\mailSending)
+2025-04-11T03:30:16.979+05:30  INFO 17616 --- [mailSending] [main] c.s.mailSending.MailSendingApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-04-11T03:30:18.672+05:30  INFO 17616 --- [mailSending] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-04-11T03:30:18.719+05:30  INFO 17616 --- [mailSending] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 26 ms. Found 0 JPA repository interfaces.
+2025-04-11T03:30:20.332+05:30  INFO 17616 --- [mailSending] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-04-11T03:30:20.360+05:30  INFO 17616 --- [mailSending] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-04-11T03:30:20.361+05:30  INFO 17616 --- [mailSending] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
+2025-04-11T03:30:20.490+05:30  INFO 17616 --- [mailSending] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-04-11T03:30:20.491+05:30  INFO 17616 --- [mailSending] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3378 ms
+2025-04-11T03:30:20.830+05:30  INFO 17616 --- [mailSending] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-04-11T03:30:21.705+05:30  INFO 17616 --- [mailSending] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4fba8eec
+2025-04-11T03:30:21.709+05:30  INFO 17616 --- [mailSending] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-04-11T03:30:21.831+05:30  INFO 17616 --- [mailSending] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-04-11T03:30:22.037+05:30  INFO 17616 --- [mailSending] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2025-04-11T03:30:22.139+05:30  INFO 17616 --- [mailSending] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-04-11T03:30:22.725+05:30  INFO 17616 --- [mailSending] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-04-11T03:30:22.983+05:30  INFO 17616 --- [mailSending] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.32
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-04-11T03:30:23.724+05:30  INFO 17616 --- [mailSending] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-04-11T03:30:23.735+05:30  INFO 17616 --- [mailSending] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-04-11T03:30:23.888+05:30  WARN 17616 --- [mailSending] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-04-11T03:30:25.151+05:30  INFO 17616 --- [mailSending] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-04-11T03:30:25.181+05:30  INFO 17616 --- [mailSending] [main] c.s.mailSending.MailSendingApplication   : Started MailSendingApplication in 9.577 seconds (process running for 10.783)
+2025-04-11T03:50:36.050+05:30  INFO 17616 --- [mailSending] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-04-11T03:50:36.403+05:30  INFO 17616 --- [mailSending] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-04-11T03:50:36.920+05:30  INFO 17616 --- [mailSending] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-04-11T03:50:37.423+05:30  INFO 17616 --- [mailSending] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-04-11T03:50:37.693+05:30  INFO 17616 --- [mailSending] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-04-11T03:50:43.333+05:30  INFO 4712 --- [mailSending] [main] c.s.mailSending.MailSendingApplication   : Starting MailSendingApplication using Java 22.0.2 with PID 4712 (E:\SpringBoot\MailSendingApp\mailSending\target\classes started by ASUS in E:\SpringBoot\MailSendingApp\mailSending)
+2025-04-11T03:50:43.339+05:30  INFO 4712 --- [mailSending] [main] c.s.mailSending.MailSendingApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-04-11T03:50:46.023+05:30  INFO 4712 --- [mailSending] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-04-11T03:50:46.120+05:30  INFO 4712 --- [mailSending] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 54 ms. Found 0 JPA repository interfaces.
+2025-04-11T03:50:47.527+05:30  INFO 4712 --- [mailSending] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-04-11T03:50:47.560+05:30  INFO 4712 --- [mailSending] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-04-11T03:50:47.560+05:30  INFO 4712 --- [mailSending] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
+2025-04-11T03:50:47.676+05:30  INFO 4712 --- [mailSending] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-04-11T03:50:47.677+05:30  INFO 4712 --- [mailSending] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4213 ms
+2025-04-11T03:50:48.368+05:30  INFO 4712 --- [mailSending] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-04-11T03:50:49.682+05:30  INFO 4712 --- [mailSending] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7459a21e
+2025-04-11T03:50:49.688+05:30  INFO 4712 --- [mailSending] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-04-11T03:50:49.876+05:30  INFO 4712 --- [mailSending] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-04-11T03:50:50.006+05:30  INFO 4712 --- [mailSending] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2025-04-11T03:50:50.122+05:30  INFO 4712 --- [mailSending] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-04-11T03:50:50.860+05:30  INFO 4712 --- [mailSending] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-04-11T03:50:51.110+05:30  INFO 4712 --- [mailSending] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.32
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-04-11T03:50:52.248+05:30  INFO 4712 --- [mailSending] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-04-11T03:50:52.274+05:30  INFO 4712 --- [mailSending] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-04-11T03:50:52.664+05:30  WARN 4712 --- [mailSending] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-04-11T03:50:53.693+05:30  INFO 4712 --- [mailSending] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-04-11T03:50:53.721+05:30  INFO 4712 --- [mailSending] [main] c.s.mailSending.MailSendingApplication   : Started MailSendingApplication in 12.221 seconds (process running for 13.755)
+2025-04-11T03:53:54.169+05:30  INFO 4712 --- [mailSending] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-04-11T03:53:54.366+05:30  INFO 4712 --- [mailSending] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-04-11T03:53:54.611+05:30  INFO 4712 --- [mailSending] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-04-11T03:53:55.562+05:30  INFO 4712 --- [mailSending] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-04-11T03:53:56.228+05:30  INFO 4712 --- [mailSending] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-04-11T03:54:05.649+05:30  INFO 17116 --- [mailSending] [main] c.s.mailSending.MailSendingApplication   : Starting MailSendingApplication using Java 22.0.2 with PID 17116 (E:\SpringBoot\MailSendingApp\mailSending\target\classes started by ASUS in E:\SpringBoot\MailSendingApp\mailSending)
+2025-04-11T03:54:05.662+05:30  INFO 17116 --- [mailSending] [main] c.s.mailSending.MailSendingApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-04-11T03:54:07.882+05:30  INFO 17116 --- [mailSending] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-04-11T03:54:07.977+05:30  INFO 17116 --- [mailSending] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 48 ms. Found 0 JPA repository interfaces.
+2025-04-11T03:54:09.890+05:30  INFO 17116 --- [mailSending] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-04-11T03:54:09.924+05:30  INFO 17116 --- [mailSending] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-04-11T03:54:09.925+05:30  INFO 17116 --- [mailSending] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.33]
+2025-04-11T03:54:10.085+05:30  INFO 17116 --- [mailSending] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-04-11T03:54:10.086+05:30  INFO 17116 --- [mailSending] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4261 ms
+2025-04-11T03:54:10.489+05:30  INFO 17116 --- [mailSending] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-04-11T03:54:12.475+05:30  INFO 17116 --- [mailSending] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7459a21e
+2025-04-11T03:54:12.483+05:30  INFO 17116 --- [mailSending] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-04-11T03:54:12.683+05:30  INFO 17116 --- [mailSending] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-04-11T03:54:12.910+05:30  INFO 17116 --- [mailSending] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.2.Final
+2025-04-11T03:54:13.122+05:30  INFO 17116 --- [mailSending] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-04-11T03:54:15.350+05:30  INFO 17116 --- [mailSending] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-04-11T03:54:15.942+05:30  INFO 17116 --- [mailSending] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.32
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-04-11T03:54:17.446+05:30  INFO 17116 --- [mailSending] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-04-11T03:54:17.463+05:30  INFO 17116 --- [mailSending] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-04-11T03:54:17.749+05:30  WARN 17116 --- [mailSending] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-04-11T03:54:19.124+05:30  INFO 17116 --- [mailSending] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-04-11T03:54:19.152+05:30  INFO 17116 --- [mailSending] [main] c.s.mailSending.MailSendingApplication   : Started MailSendingApplication in 15.412 seconds (process running for 16.773)
+2025-04-11T03:57:50.613+05:30  INFO 17116 --- [mailSending] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-04-11T03:57:50.741+05:30  INFO 17116 --- [mailSending] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-04-11T03:57:50.849+05:30  INFO 17116 --- [mailSending] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-04-11T03:57:50.978+05:30  INFO 17116 --- [mailSending] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-04-11T03:57:51.243+05:30  INFO 17116 --- [mailSending] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
